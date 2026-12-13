@@ -4,8 +4,8 @@
 *{box-sizing:border-box}html{background:var(--bg);color:var(--fg);font:500 18px/1.6 SG,system-ui,sans-serif}
 body{margin:0 auto;max-width:760px;padding:40px 22px 80px}
 header{display:flex;align-items:center;gap:16px;margin-bottom:36px}header img{width:64px;height:64px;border-radius:50%}
-header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:28px}
-nav{margin-left:auto;display:flex;gap:18px;font-size:15px}nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--fg)}
+header>a{white-space:nowrap;color:var(--fg);text-decoration:none;font-weight:700;font-size:28px}
+nav{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}nav a{color:var(--mute);text-decoration:none;white-space:nowrap}nav a:hover{color:var(--fg)}
 h1{font-size:44px;line-height:1.1;margin:0 0 14px}h2{font-size:24px;margin:34px 0 8px}
 .grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
 p,li{color:#d9dcea}a{color:var(--b)}.mute{color:var(--mute);font-size:15px}
